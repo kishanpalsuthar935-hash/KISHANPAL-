@@ -1,6 +1,0 @@
-{
-  "name": "Work Portfolio Showcase",
-  "description": "An elegant portfolio application to upload, organize, and showcase photos of your work, services, and craftsmanship with instant sharing.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
